@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101522">
+    <meta name="description" content="Testa os teus conhecimentos sobre Fernando Pessoa e o poema Nevoeiro.">
+    <title>Nevoeiro — O desafio de Fernando Pessoa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <a class="wordmark" href="/" aria-label="Nevoeiro, início"><span class="wordmark-icon">N.</span> NEVOEIRO</a>
+        <span class="topbar-note">UM DESAFIO LITERÁRIO</span>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow"><span class="eyebrow-line"></span> LITERATURA PORTUGUESA</p>
+        <h1 id="page-title">Encontra o teu<br><em>caminho no nevoeiro.</em></h1>
+        <p class="intro-copy">15 perguntas sobre Fernando Pessoa e o poema que fecha <i>Mensagem</i>. Quanto sabes sobre o poeta e a hora de Portugal?</p>
+        <div class="intro-meta">
+          <span><span class="meta-dot"></span> 15 perguntas</span>
+          <span>Escolha múltipla</span>
+          <span>Classificação online</span>
+        </div>
+      </section>
+
+      <div class="content-grid">
+        <section class="quiz-card" aria-label="Questionário">
+          <div id="start-screen" class="start-screen">
+            <div class="start-art" aria-hidden="true">
+              <span class="art-sun"></span><span class="art-horizon"></span>
+              <span class="art-quote">“É a Hora!”</span>
+              <span class="art-caption">FERNANDO PESSOA · MENSAGEM</span>
+            </div>
+            <div class="start-content">
+              <p class="section-kicker">O DESAFIO</p>
+              <h2>Uma viagem em<br>15 perguntas.</h2>
+              <p>Da vida de Fernando Pessoa às imagens e aos mistérios de <i>Nevoeiro</i>. Escolhe uma resposta em cada pergunta e vê como te saíste.</p>
+              <label class="name-label" for="player-name">O teu nome para a classificação</label>
+              <input id="player-name" class="name-input" type="text" maxlength="24" autocomplete="nickname" placeholder="Como te chamam?">
+              <button id="start-button" class="primary-button">Começar desafio <span aria-hidden="true">→</span></button>
+              <p id="start-error" class="form-error" role="alert"></p>
+            </div>
+          </div>
+
+          <div id="quiz-screen" class="quiz-screen" hidden>
+            <div class="quiz-topline"><span id="question-count">PERGUNTA 01 / 15</span><span id="question-category">FERNANDO PESSOA</span></div>
+            <div class="progress-track"><div id="progress-bar" class="progress-bar"></div></div>
+            <h2 id="question-text" class="question-text"></h2>
+            <div id="answer-list" class="answer-list" role="group" aria-labelledby="question-text"></div>
+            <div class="quiz-footer"><span id="answer-hint">ESCOLHE UMA RESPOSTA</span><button id="next-button" class="next-button" disabled>Confirmar resposta <span aria-hidden="true">→</span></button></div>
+          </div>
+
+          <div id="result-screen" class="result-screen" hidden>
+            <div class="result-icon" aria-hidden="true">✳</div>
+            <p class="section-kicker">FIM DO DESAFIO</p>
+            <h2 id="result-heading">Boa viagem.</h2>
+            <p id="result-message" class="result-message"></p>
+            <div class="score-display"><span id="final-score">0</span><span class="score-total">/ 15</span></div>
+            <p id="score-status" class="score-status">A guardar resultado na classificação online…</p>
+            <button id="play-again-button" class="primary-button">Jogar novamente <span aria-hidden="true">↻</span></button>
+          </div>
+        </section>
+
+        <aside class="leaderboard-card" aria-labelledby="leaderboard-title">
+          <div class="leaderboard-heading">
+            <div><p class="section-kicker">QUEM JÁ ATRAVESSOU</p><h2 id="leaderboard-title">Classificação</h2></div>
+            <span class="online-indicator"><span></span> ONLINE</span>
+          </div>
+          <p class="leaderboard-subtitle">As melhores pontuações de todos os jogadores.</p>
+          <div id="leaderboard" class="leaderboard-list" aria-live="polite">
+            <p class="leaderboard-loading">A carregar classificação…</p>
+          </div>
+          <p class="leaderboard-footnote"><span aria-hidden="true">✦</span> A tua pontuação fica guardada para todos.</p>
+          <div class="poem-note"><span class="poem-mark">“</span><p>Sem a loucura que é o homem<br>Mais que a besta sadia,<br>Cadáver adiado que procria?</p><span class="poem-attribution">MENSAGEM · “D. SEBASTIÃO, REI DE PORTUGAL”</span></div>
+        </aside>
+      </div>
+      <footer class="site-footer"><span>UMA HOMENAGEM À POESIA PORTUGUESA</span><span>FERNANDO PESSOA · 1888—1935</span></footer>
+    </main>
+  </body>
+</html>
